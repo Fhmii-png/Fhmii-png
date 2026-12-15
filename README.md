@@ -68,8 +68,6 @@ For me, every bug is an opportunity to learn, every project is a step forward, a
 </div>
 
 
-<img src="https://raw.githubusercontent.com/arcstar77/arcstar77/output/snake.svg" alt="Snake animation" />
-
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
