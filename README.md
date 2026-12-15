@@ -73,9 +73,6 @@ For me, every bug is an opportunity to learn, every project is a step forward, a
     media="(prefers-color-scheme: dark)"
     srcset="https://raw.githubusercontent.com/Fhmii-png/Fhmii-png/output/pacman-contribution-graph-dark.svg">
 
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Fhmii-png/Fhmii-png/output/pacman-contribution-graph.svg">
 
   <img
     alt="Pacman Contribution Graph"
