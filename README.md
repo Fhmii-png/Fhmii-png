@@ -38,6 +38,3 @@ For me, every bug is an opportunity to learn, every project is a step forward, a
 </div>
 
 ---
-
-- **[nama-proyek](https://github.com/Fhmii-png/nama-proyek)** ·
-  <sub>Bahasa pemrograman</sub>
