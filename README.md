@@ -10,7 +10,7 @@
         </a>
       </td>
       <td style="border: none; vertical-align: middle;">
-        <kbd><b>Informatics</b></kbd>
+        <kbd><b>Informatics Engineer</b></kbd>
       </td>
     </tr>
   </table>
