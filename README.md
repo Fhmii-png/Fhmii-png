@@ -7,7 +7,7 @@
 
 <br/>
 
-`[ SYSTEM ONLINE ]` &nbsp; ` [ ACCESS GRANTED ]` &nbsp; `[ VERSION 2.0 ]`
+`[ SYSTEM ONLINE ]` &nbsp; `[ ACCESS GRANTED ]` &nbsp; `[ VERSION 2.0 ]`
 
 </div>
 
@@ -20,7 +20,6 @@
 **MUH. FAHMI ASHAR**
 
 *Informatics Engineering Student · Developer · CTF Player*
-
 
 </div>
 
@@ -48,15 +47,19 @@ My long-term ambition? Build something extraordinary from a small idea.
 
 **PROGRAMMING LANGUAGES**
 
-<img src="https://skillicons.dev/icons?i=cpp,python,php,js,html,css"/>
+<img src="https://skillicons.dev/icons?i=cpp,python,php,js,html,css" />
+
+<br/>
 
 **FRAMEWORKS & DEVELOPMENT**
 
-<img src="https://skillicons.dev/icons?i=laravel,bootstrap,git,github,vscode"/>
+<img src="https://skillicons.dev/icons?i=laravel,bootstrap,git,github,vscode" />
+
+<br/>
 
 **SYSTEMS & CREATIVE TOOLS**
 
-<img src="https://skillicons.dev/icons?i=linux,arduino,figma,ps"/>
+<img src="https://skillicons.dev/icons?i=linux,arduino,figma,ps" />
 
 </div>
 
@@ -65,12 +68,12 @@ My long-term ambition? Build something extraordinary from a small idea.
 ### `03 / CYBER OPERATIONS`
 
 ```text
-[01] WEB SECURITY       ███████░░░  EXPLORING
-[02] OSINT              ██████░░░░  EXPLORING
-[03] CRYPTOGRAPHY       ██████░░░░  LEARNING
-[04] DIGITAL FORENSICS  ██████░░░░  LEARNING
-[05] REVERSE ENGINEERING████░░░░░░  LEARNING
-[06] CTF                ███████░░░  PRACTICING
+[01] WEB SECURITY        ███████░░░  EXPLORING
+[02] OSINT               ██████░░░░  EXPLORING
+[03] CRYPTOGRAPHY        ██████░░░░  LEARNING
+[04] DIGITAL FORENSICS   ██████░░░░  LEARNING
+[05] REVERSE ENGINEERING ████░░░░░░  LEARNING
+[06] CTF                 ███████░░░  PRACTICING
 ```
 
 > Curious about what's happening behind the scenes. Learning by investigating, experimenting, and solving challenges.
@@ -122,6 +125,7 @@ My long-term ambition? Build something extraordinary from a small idea.
 </tr>
 </table>
 
+---
 
 ### `05 / GITHUB INTELLIGENCE`
 
@@ -145,6 +149,7 @@ My long-term ambition? Build something extraordinary from a small idea.
 
 </div>
 
+---
 
 ### `06 / CONNECT TO FAHMI`
 
@@ -153,9 +158,11 @@ My long-term ambition? Build something extraordinary from a small idea.
 <a href="https://github.com/Fhmii-png">
 <img src="https://img.shields.io/badge/GITHUB-ACCESS-00ff9c?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
+
 <a href="https://www.linkedin.com/in/muh-fahmi-ashar-5172883aa/">
 <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-00ff9c?style=for-the-badge&logo=linkedin&logoColor=black"/>
 </a>
+
 <a href="https://www.instagram.com/mhmmdfhmiiiii_/">
 <img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-00ff9c?style=for-the-badge&logo=instagram&logoColor=black"/>
 </a>
