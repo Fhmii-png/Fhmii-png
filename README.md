@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:020617,50:071b2b,100:00ff9c&text=FAHMI.exe&fontColor=00ff9c&fontSize=65&fontAlignY=48&desc=BUILDING%20THE%20FUTURE%20ONE%20LINE%20AT%20A%20TIME&descSize=13&descAlignY=68&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:020617,50:071b2b,100:00ff9c&text=SuperFhmiiiii&fontColor=00ff9c&fontSize=65&fontAlignY=48&desc=BUILDING%20THE%20FUTURE%20ONE%20LINE%20AT%20A%20TIME&descSize=13&descAlignY=68&animation=fadeIn"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=%3E+Initializing+Fahmi.exe...;%3E+Developer+mode+activated.;%3E+Cybersecurity+enthusiast.;%3E+Always+learning.+Always+building." />
 
