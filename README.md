@@ -5,18 +5,39 @@
 </picture>
 </p>
 
-<p align="center"><b>Nama Kamu</b><br>Peran kamu di sini</p>
+<p align="center"><b>SuperrFhmiii</b><br>Informatic engineer</p>
 
 <p align="center">
   <a href="https://github.com/Fhmii-png">GitHub</a> ·
-  <a href="mailto:email@kamu.com">Email</a>
 </p>
 
-Tulis 1–2 kalimat tentang dirimu dan apa yang sedang kamu pelajari atau kerjakan.
+Just a student who treats coding as more than a skill—it’s a passion and a professional hobby. When I’m not immersed in lines of code, you’ll probably find me enjoying my ultimate comfort meal: Indomie with eggs.
 
-**Sedang dikerjakan:** nama proyekmu.
+I’ve always admired Iron Man—not just because of the suit, but because of the mindset of building something extraordinary from a simple garage. That vision inspires my own journey. My dream is to build a startup from a small room, grow it through innovation and persistence, and one day stand alongside—or even surpass—the biggest names in the tech industry.
 
-#### Proyek
+For me, every bug is an opportunity to learn, every project is a step forward, and every line of code brings me closer to turning ambitious ideas into reality.
 
-- **[nama-proyek](https://github.com/Fhmii-png/nama-proyek)** · Deskripsi singkat.  
+<div align="center">
+
+**PROGRAMMING LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=cpp,python,php,js,html,css" />
+
+<br/>
+
+**FRAMEWORKS & DEVELOPMENT**
+
+<img src="https://skillicons.dev/icons?i=laravel,bootstrap,git,github,vscode" />
+
+<br/>
+
+**SYSTEMS & CREATIVE TOOLS**
+
+<img src="https://skillicons.dev/icons?i=linux,arduino,figma,ps" />
+
+</div>
+
+---
+
+- **[nama-proyek](https://github.com/Fhmii-png/nama-proyek)** ·
   <sub>Bahasa pemrograman</sub>
