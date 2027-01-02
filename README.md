@@ -1,132 +1,138 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=F7DF1E&center=true&vCenter=true&width=650&height=60&lines=HELLO%2C+I'M+FAHMI+%F0%9F%91%8B;INFORMATICS+ENGINEERING;CYBER+SECURITY+ENTHUSIAST;FUTURE+TECH+ENTREPRENEUR" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=30&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=800&height=60&lines=HELLO%2C+WORLD!+%F0%9F%91%8B;I'M+MUH.+FAHMI+ASHAR;DEVELOPER+%7C+CTF+PLAYER;EXPLORE.+CREATE.+INNOVATE." />
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=gradient&text=MUH.%20FAHMI%20ASHAR&fontColor=ffffff&fontSize=40&fontAlignY=50&animation=fadeIn&stroke=F7DF1E&strokeWidth=1" width="100%" />
-
-**💻 Developer | 🔐 Cyber Security | 🚩 CTF Player | ⚡ Tech Explorer**
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Fhmii-png)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/mhmmdfhmiiiii_/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/muh-fahmi-ashar-5172883aa/)
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-```yaml
-name: Muh. Fahmi Ashar
-nickname: Fhmiii
-education: Informatics Engineering Student
-university: Universitas Muslim Indonesia
-interests:
-  - Software Development
-  - Cyber Security
-  - Capture The Flag (CTF)
-  - Internet of Things
-  - Artificial Intelligence
-```
-
-Just a student who sees coding as more than a skill. For me, it's a passion, a creative outlet, and a way to turn ideas into reality.
-
-When I'm not exploring code, you'll probably find me enjoying my ultimate comfort food: **Indomie with eggs 🍜**
-
-I've always admired Iron Man, not just because of the suit, but because of the mindset behind it. My dream is to build a technology startup from a small room and eventually create something extraordinary.
-
-> Every bug is a lesson. Every project is an experiment. Every line of code is a step closer to something extraordinary.
-
----
-
-## ⚡ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=cpp,python,php,html,css,js,bootstrap,laravel,git,github,linux,arduino,vscode,figma,ps&perline=5" />
-
-</div>
-
----
-
-## 🔐 Cyber Security Journey
-
-- 🌐 Web Exploitation
-- 🔎 Open Source Intelligence (OSINT)
-- 🔏 Cryptography
-- 🧩 Reverse Engineering
-- 💾 Digital Forensics
-- 🐧 Linux & Networking
-- 🚩 Capture The Flag (CTF)
-
-<div align="center">
-
-`LEARN` → `EXPERIMENT` → `BREAK` → `UNDERSTAND` → `IMPROVE`
-
-</div>
-
----
-
-## 🚀 Projects & Experiments
-
-| Project | Description |
-|---|---|
-| 🌱 Smart Plant Watering | IoT automatic plant watering |
-| 🔐 CTF Challenges | Cybersecurity experiments |
-| 💻 Web Development | Web application projects |
-| ⚡ IoT Experiments | ESP32 & embedded systems |
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Fhmii-png&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fhmii-png&layout=compact&theme=radical&hide_border=true" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,50:101B3D,100:00E5FF&height=3&section=header" width="100%"/>
 
 <br/>
 
-<img width="70%" src="https://nirzak-streak-stats.vercel.app/?user=Fhmii-png&theme=radical&hide_border=true" />
+### `> WHO AM I?`
+
+**Informatics Engineering Student | Developer | Cyber Security Enthusiast**
+
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fhmii-png)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mhmmdfhmiiiii_/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muh-fahmi-ashar-5172883aa/)
 
 </div>
 
 ---
 
-## 🏆 GitHub Achievements
+## 🧑‍💻 About Me
+
+```yaml
+name: Muh. Fahmi Ashar
+nickname: Fahmi
+university: Universitas Muslim Indonesia
+major: Informatics Engineering
+status: Student
+
+currently:
+  learning:
+    - Software Development
+    - Cyber Security
+    - Artificial Intelligence
+    - Internet of Things
+
+  exploring:
+    - Capture The Flag
+    - Web Security
+    - Digital Forensics
+    - Open Source Intelligence
+```
+
+I believe technology is more than just writing code. It's about solving problems, building ideas, and creating something meaningful.
+
+Inspired by the creativity of Tony Stark, I dream of building technology that starts from a small idea and grows into something extraordinary.
+
+> "Great things are built by people who never stop experimenting."
+
+---
+
+## ⚙️ Tech Arsenal
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Fhmii-png&theme=radical&no-frame=true&no-bg=true&column=4" width="100%" />
+### Languages
+<img src="https://skillicons.dev/icons?i=cpp,python,php,js,html,css" />
+
+### Frameworks & Tools
+<img src="https://skillicons.dev/icons?i=laravel,bootstrap,git,github,linux,vscode,figma,ps" />
+
+### Hardware & IoT
+<img src="https://skillicons.dev/icons?i=arduino" />
 
 </div>
 
 ---
 
-## 👾 Contribution Graph
+## 🔐 Cyber Security
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Fhmii-png/Fhmii-png/output/pacman-contribution-graph-dark.svg" width="100%" alt="Pacman Contribution Graph" />
+<img src="https://img.shields.io/badge/WEB-EXPLOITATION-00F7FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/OSINT-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CRYPTOGRAPHY-00C853?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DIGITAL-FORENSICS-FF6D00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CTF-PLAYER-FF1744?style=for-the-badge"/>
+
+</div>
+
+Currently exploring the world of cybersecurity through hands-on challenges, Linux environments, and Capture The Flag competitions.
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Tech |
+|:---|:---|:---|
+| 🌱 Smart Plant Watering | Automatic plant watering system | Arduino / IoT |
+| 🚩 CTF Journey | Cybersecurity challenge experiments | Linux / Security |
+| 💻 Web Development | Web application development | PHP / Laravel |
+| ⚡ IoT Experiments | Exploring connected devices | ESP32 / Arduino |
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Fhmii-png&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00F7FF&icon_color=8A2BE2&text_color=FFFFFF&rank_icon=github"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fhmii-png&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00F7FF&text_color=FFFFFF"/>
+
+<br/>
+
+<img width="70%" src="https://nirzak-streak-stats.vercel.app/?user=Fhmii-png&theme=tokyonight&hide_border=true&background=050816&ring=00F7FF&fire=8A2BE2&currStreakLabel=00F7FF"/>
 
 </div>
 
 ---
 
+## 🏆 Achievements
+
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" width="100%" />
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Fhmii-png&label=PROFILE+VIEWS&color=F7DF1E&style=for-the-badge" />
-
-### "Dream big. Start small. Build something extraordinary."
-
-⭐ Thanks for visiting my profile!
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
+<img src="https://github-profile-trophy.vercel.app/?username=Fhmii-png&theme=algolia&no-frame=true&no-bg=true&column=4&margin-w=10"/>
 
 </div>
+
+---
+
+## 🌌 My Philosophy
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,100:172554&height=120&section=header&text=THINK%20%7C%20BUILD%20%7C%20BREAK%20%7C%20REPEAT&fontSize=20&fontColor=00F7FF&animation=fadeIn"/>
+
+**Dream big. Start small. Keep building.**
+
+*One day, the idea will become reality.*
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=Fhmii-png&label=PROFILE%20VISITORS&color=00F7FF&style=for-the-badge"/>
+
+</div>
+
