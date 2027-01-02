@@ -123,23 +123,29 @@ My long-term ambition? Build something extraordinary from a small idea.
 </tr>
 </table>
 
----
 
 ### `05 / GITHUB INTELLIGENCE`
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Fhmii-png&show_icons=true&hide_border=true&bg_color=020617&title_color=00ff9c&icon_color=00ff9c&text_color=cbd5e1&rank_icon=github"/>
+<a href="https://github.com/Fhmii-png">
+<img src="https://img.shields.io/badge/GITHUB-Fhmii--png-00ff9c?style=for-the-badge&logo=github&logoColor=black&labelColor=020617"/>
+</a>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fhmii-png&layout=compact&hide_border=true&bg_color=020617&title_color=00ff9c&text_color=cbd5e1"/>
+<a href="https://github.com/Fhmii-png?tab=repositories">
+<img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-00ff9c?style=for-the-badge&logo=github&logoColor=black&labelColor=020617"/>
+</a>
 
-<br/>
+<a href="https://github.com/Fhmii-png?tab=activity">
+<img src="https://img.shields.io/badge/ACTIVITY-VIEW-00ff9c?style=for-the-badge&logo=activitypub&logoColor=black&labelColor=020617"/>
+</a>
 
-<img width="75%" src="https://nirzak-streak-stats.vercel.app/?user=Fhmii-png&hide_border=true&background=020617&ring=00ff9c&fire=00ff9c&currStreakLabel=00ff9c&sideLabels=cbd5e1&dates=64748b"/>
+<br/><br/>
+
+**[ VIEW MY CONTRIBUTIONS ](https://github.com/Fhmii-png)**
 
 </div>
 
----
 
 ### `06 / CONNECT TO FAHMI`
 
