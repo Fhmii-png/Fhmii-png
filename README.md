@@ -21,7 +21,6 @@
 
 *Informatics Engineering Student · Developer · CTF Player*
 
-Universitas Muslim Indonesia — Indonesia
 
 </div>
 
