@@ -1,82 +1,186 @@
-<div align="left">
-  <table>
-    <tr>
-      <td style="border: none; vertical-align: middle;">
-        <h2 style="margin: 0;">Halo Bang</h2>
-      </td>
-      <td style="border: none; vertical-align: middle;">
-        <a href="https://github.com/arcstar77">
-          <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=1000&color=F7DF1E&center=false&vCenter=true&width=110&lines=Superrr;Fhmiii" alt="Fahmi" />
-        </a>
-      </td>
-      <td style="border: none; vertical-align: middle;">
-        <kbd><b>Informatics Engineer</b></kbd>
-      </td>
-    </tr>
-  </table>
+<!--
+  GITHUB PROFILE README
+  Name: Muh. Fahmi Ashar
+  Theme: Dark / Radical / Cyber
+-->
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=1000&color=F7DF1E&center=true&vCenter=true&width=650&height=60&lines=HELLO%2C+I'M+FAHMI+%F0%9F%91%8B;INFORMATICS+ENGINEERING;CYBERSECURITY+ENTHUSIAST;FUTURE+TECH+ENTREPRENEUR" alt="Typing SVG" />
+
+<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=gradient&text=MUH.%20FAHMI%20ASHAR&fontColor=ffffff&fontSize=40&fontAlignY=50&animation=fadeIn&stroke=F7DF1E&strokeWidth=1" width="100%" />
+
+<p>
+  <kbd>💻 Developer</kbd>
+  <kbd>🔐 Cyber Security Enthusiast</kbd>
+  <kbd>🚩 CTF Player</kbd>
+  <kbd>⚡ Tech Explorer</kbd>
+</p>
+
+<a href="https://github.com/Fhmii-png">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://www.instagram.com/mhmmdfhmiiiii_/">
+  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/muh-fahmi-ashar-5172883aa/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+```yaml
+name: Muh. Fahmi Ashar
+nickname: Fahmi / Fhmiii
+education: Informatics Engineering Student
+university: Universitas Muslim Indonesia
+interests:
+  - Software Development
+  - Cyber Security
+  - Capture The Flag (CTF)
+  - Internet of Things
+  - Artificial Intelligence
+currently_learning:
+  - Programming
+  - Web Development
+  - Cyber Security
+  - Linux
+```
+
+I'm just a student who sees coding as more than a skill. For me, it's a passion, a creative outlet, and a way to turn ideas into reality.
+
+When I'm not exploring code or solving technical challenges, you'll probably find me enjoying my ultimate comfort food: **Indomie with eggs.** 🍜
+
+I've always admired Iron Man, not just because of the suit, but because of the mindset behind it. The idea of creating something extraordinary from a simple garage inspires me to dream bigger.
+
+My ambition is to build a technology startup from a small room, grow it through innovation and persistence, and eventually create something that makes a real impact.
+
+> Every bug is a lesson. Every project is an experiment. Every line of code is a step closer to something extraordinary.
+
+---
+
+## ⚡ Tech Stack & Tools
+
+**💻 Programming Languages**
+
+<p>
+<img src="https://skillicons.dev/icons?i=cpp,python,php,js" />
+</p>
+
+**🌐 Web Development**
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,laravel" />
+</p>
+
+**🛠️ Tools & Technologies**
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,ps,linux,arduino" />
+</p>
+
+---
+
+## 🔐 Cyber Security & CTF
+
+I'm interested in understanding how systems work, identifying vulnerabilities, and learning how to secure digital environments.
+
+**Areas I'm Exploring:**
+
+- 🌐 Web Exploitation
+- 🔎 Open Source Intelligence (OSINT)
+- 🔏 Cryptography
+- 🧩 Reverse Engineering
+- 💾 Digital Forensics
+- 🐧 Linux & Networking
+- 🚩 Capture The Flag (CTF)
+
+**My philosophy:**
+
+`Learn → Experiment → Break → Understand → Improve`
+
+---
+
+## 🚀 Projects & Experiments
+
+| Project | Description |
+|---|---|
+| 🌱 Smart Plant Watering | IoT-based automatic plant watering system |
+| 🔐 CTF Challenges | Cybersecurity challenges and experiments |
+| 💻 Web Development | Learning and building web applications |
+| ⚡ IoT Experiments | Exploring ESP32 and embedded systems |
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Fhmii-png&show_icons=true&count_private=true&include_all_commits=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=F7DF1E&icon_color=F7DF1E" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fhmii-png&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=0D1117&title_color=F7DF1E" />
+
+<br/>
+
+<img width="70%" src="https://nirzak-streak-stats.vercel.app/?user=Fhmii-png&theme=radical&hide_border=true&background=0D1117&ring=F7DF1E&fire=F7DF1E&currStreakLabel=F7DF1E" />
+
 </div>
 
 ---
 
-Just a student who treats coding as more than a skill—it’s a passion and a professional hobby. When I’m not immersed in lines of code, you’ll probably find me enjoying my ultimate comfort meal: Indomie with eggs.
+## 🏆 GitHub Achievements
 
-I’ve always admired Iron Man—not just because of the suit, but because of the mindset of building something extraordinary from a simple garage. That vision inspires my own journey. My dream is to build a startup from a small room, grow it through innovation and persistence, and one day stand alongside—or even surpass—the biggest names in the tech industry.
+<div align="center">
 
-For me, every bug is an opportunity to learn, every project is a step forward, and every line of code brings me closer to turning ambitious ideas into reality.
-
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mhmmdfhmiiiii_/)
-
-
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-
----
-
-![](https://github-readme-stats.vercel.app/api?username=arcstar77&theme=radical&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=arcstar77&theme=radical&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=arcstar77&theme=radical&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
-[![](https://visitcount.itsvg.in/api?id=arcstar77&icon=0&color=0)](https://visitcount.itsvg.in)
-
-
-![](https://github-profile-trophy.vercel.app/?username=arcstar77&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
----
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-
-![](https://github-contributor-stats.vercel.app/api?username=arcstar77&limit=5&theme=ambient_gradient&combine_all_yearly_contributions=true)
-[![](https://visitcount.itsvg.in/api?id=arcstar77&icon=10&color=0)](https://visitcount.itsvg.in)
-
----
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="cplusplus logo"  />
-  <img width="15" />
+<img src="https://github-profile-trophy.vercel.app/?username=Fhmii-png&theme=radical&no-frame=true&no-bg=true&column=4&margin-w=10" width="100%" />
 
 </div>
 
+---
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Fhmii-png/Fhmii-png/output/pacman-contribution-graph-dark.svg">
+## 🟡 Contribution Graph
 
-</picture>
+<div align="center">
 
+<img src="https://raw.githubusercontent.com/Fhmii-png/Fhmii-png/output/pacman-contribution-graph-dark.svg" width="100%" alt="Pacman Contribution Graph" />
 
+</div>
 
+---
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 💭 Developer Mindset
 
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" width="100%" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/FOCUS-Continuous%20Learning-F7DF1E?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/MINDSET-Never%20Stop%20Building-00C853?style=for-the-badge&labelColor=0D1117" />
+
+<br/><br/>
+
+**"Dream big. Start small. Build something extraordinary."**
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=Fhmii-png&label=PROFILE+VIEWS&color=F7DF1E&style=for-the-badge" />
+
+</div>
+
+---
+
+<div align="center">
+
+### Thanks for stopping by! 👋
+
+⭐ Feel free to explore my repositories and follow my journey.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
+
+</div>
